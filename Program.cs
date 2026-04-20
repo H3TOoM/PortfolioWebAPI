@@ -43,13 +43,10 @@ var app = builder.Build();
 // Add Global Exception Handling Middleware
 app.UseGlobalExceptionHandler();
 
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-    app.MapScalarApiReference();
 
-}
+ app.MapOpenApi();
+ app.MapScalarApiReference();
+
 
 app.UseHttpsRedirection();
 
